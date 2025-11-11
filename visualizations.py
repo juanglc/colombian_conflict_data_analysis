@@ -468,7 +468,7 @@ El desplazamiento infantil tiene consecuencias devastadoras en desarrollo, educa
 
     with col3:
         if "Sexo" in children_df.columns:
-            girls = children_df.filter(pl.col("Sexo") == "MUJER")["Personas por ocurrencia"].sum()
+            girls = children_df.filter(pl.col("Sexo") == "Mujer")["Personas por ocurrencia"].sum()
             st.metric(
                 "👧 Niñas Afectadas",
                 f"{int(girls):,}",
@@ -477,7 +477,7 @@ El desplazamiento infantil tiene consecuencias devastadoras en desarrollo, educa
 
     with col4:
         if "Sexo" in children_df.columns:
-            boys = children_df.filter(pl.col("Sexo") == "HOMBRE")["Personas por ocurrencia"].sum()
+            boys = children_df.filter(pl.col("Sexo") == "Hombre")["Personas por ocurrencia"].sum()
             st.metric(
                 "👦 Niños Afectados",
                 f"{int(boys):,}",
